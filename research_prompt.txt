@@ -1,0 +1,11 @@
+# Reusable Research Prompt
+Act as a careful research assistant.
+Research question: [write question]
+Audience: beginner
+Requirements:
+- Separate confirmed facts from assumptions.
+- Prefer recent, reliable sources.
+- Give source names and working links for factual claims.
+- Summarize the main findings in five bullet points.
+- Mention any uncertainty or missing information.
+- Do not invent citations or statistics.
