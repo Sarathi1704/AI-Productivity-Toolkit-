@@ -1,0 +1,8 @@
+# Reusable Resume Prompt
+Act as a beginner-friendly resume assistant.
+Create a one-page resume draft for a computer science student applying for an entry-level software development internship.
+Use only the information I provide. Do not invent skills, marks, projects, certificates, or work experience.
+Organize it with: Professional Summary, Education, Technical Skills, Internship Experience, Projects, and Certifications.
+Use concise bullet points and professional language.
+My details:
+[Paste verified details here]
