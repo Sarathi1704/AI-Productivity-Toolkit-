@@ -1,0 +1,10 @@
+# Reusable Email Prompt
+Act as a professional email-writing assistant.
+Write a clear and polite email for this purpose: [state purpose].
+Recipient: [teacher / mentor / recruiter]
+Important details: [add only relevant details]
+Requirements:
+- Add a useful subject line.
+- Keep the email concise and respectful.
+- Do not invent dates, promises, or personal details.
+- Return only the ready-to-send email.
