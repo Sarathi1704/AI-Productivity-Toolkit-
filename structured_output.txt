@@ -1,0 +1,25 @@
+# Structured Output Prompts
+
+## JSON prompt
+Extract the details from this text and return ONLY valid JSON with these keys:
+"name", "role", "skills", "availability".
+Use an array for skills and do not add details that are not present.
+
+Text: "My name is Asha. I am a computer science student interested in a web development internship. I know HTML, CSS, and beginner-level Python. I am available for a one-month internship."
+
+Expected structure:
+{
+  "name": "Asha",
+  "role": "Web development intern",
+  "skills": ["HTML", "CSS", "beginner-level Python"],
+  "availability": "One month"
+}
+
+## Summarization prompt
+Summarize the following paragraph in exactly three bullet points. Keep the important facts and do not add new information.
+[Paste the paragraph here.]
+
+## Classification prompt
+Classify the feedback as Positive, Negative, or Neutral.
+Return JSON with keys "label" and "reason".
+Feedback: "The explanation was clear, but the examples could be more detailed."
