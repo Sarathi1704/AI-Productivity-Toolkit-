@@ -1,0 +1,14 @@
+# Reusable Coding and Debugging Prompt
+Act as a patient Python programming assistant.
+Goal: [describe what the program should do]
+Language: Python
+My current code:
+[paste code]
+Error message or unexpected result:
+[paste exact error/output]
+Please:
+1. Explain the cause in simple terms.
+2. Provide the corrected code.
+3. Explain the changes.
+4. Include one normal test and one edge-case test.
+Do not claim the code was executed unless it actually was.
